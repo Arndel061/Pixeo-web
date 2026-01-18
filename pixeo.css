@@ -1,0 +1,277 @@
+      * {        
+            margin: 0px;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: blue;  
+            padding: 1.5em 0;
+            text-align: center;
+            border-bottom: 4px solid white;
+            animation: fadeInDown 3s;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            animation: fadeIn 2s;
+            color: white;
+            font-family: Helvetica;
+            padding-bottom: 20px;
+        }
+        .h1 {
+            color: black;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+        }   
+        nav ul li {
+            margin: 0 2em;
+            font-size: 20px;
+        }
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            color: white;
+            border: solid 1px white;
+            border-radius: 50px;
+            padding: 3px 3px 3px 3px;
+        }
+        main {
+            padding: 2em;
+            text-align: center;
+            margin: 10px;
+            border: 1px solid white;     
+            border-radius: 50px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);           
+        }
+        section {
+            margin: 2em 0;
+            padding: 1em;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        /* Styling for Section Titles */
+        section h2 {ez
+            font-size: 2rem;
+            margin-bottom: 1.5em;
+            color: #333;
+            font-weight: bold;
+        }
+        /* Technology Section */
+        .tech-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2em;
+            font-size: 5px;
+        }
+        .tech-item {
+            border: 2px solid white;
+            border-radius: 30px;        
+            padding: 2em;
+            text-align: center;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+            transition: transform 0.2s;
+            margin: 1px;     
+        }
+        .tech-item img {
+        width: 50px;
+            height: 50px;
+            margin-bottom: 1em;
+            object-fit: contain;
+            border-radius: 50px;
+        }
+        .tech-item:hover {
+            transform: scale(1.25);
+        }
+        .tech-item h3 {
+            margin-top: 1em;
+            font-weight: bold;
+            color: blue;
+        }
+        /* Team Section */       
+        .team-members {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2em;
+            font-size: 1px;
+        }
+        .team-member {
+            border: 2px solid blue;
+            border-radius: 100px;        
+            padding: 1em;
+            text-align: center;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s;
+            margin: 12px;
+            font-size: 1px;
+        }
+        .team-container{
+            font-size: 5px;
+        }
+        .team-member img {
+            border-radius: 100px;
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            font-size: 17px;
+            padding-top: -10px;
+        }
+        .team-member:hover {
+            transform: scale(1.18);
+        }
+        .team-member p {
+            margin-top: 0.5em;
+            font-weight: bold;
+            color: #333;
+            font-size: 10px;
+            margin-top: 0px;
+            color: blue;
+        }
+        .team-member h3 {
+            font-size: 17px;
+            padding-bottom: -10px;
+        }
+        /* Footer */
+        footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 1em;
+            margin-top: 2em;
+            border-top: 4px solid white;
+            border-bottom: 4px solid;
+            background-color: white;
+            font-size: 20px;
+            margin-left: -32px;
+            margin-right: -32px;
+            margin-bottom: -32px;
+            border-radius: 0 0 48px 48px;
+        }
+        footer .social-links a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 1em;
+            font-size: 1em; /* Increase icon size */
+            transition: color 0.3s;
+        }
+        footer .social-links a:hover {
+            color: #4caf50;
+            font-size: 40px;
+        }
+        .social-icons{
+            font-size: 40px;
+        }
+        /* Animations */
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+             /* Reach out to us */
+        .Rotu-container{
+            font-family: Times New Roman;
+            font-size: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2em;
+            color: black;
+        }
+        .Rotu-item{
+            border: solid 3px blue;
+            background-color: white;
+            transition: 0.3s;
+            border-radius: 100px;
+            text-align: center;
+            padding: 0.2em;
+            margin: 5px;
+        }
+        .Rotu-item h3 {
+            margin-top: 1em;
+            font-weight: bold;
+            color: blue;
+        }
+        .Rotu-item:hover {
+            transform: scale(1.10);     
+            }           
+       /* Contact form */
+    .contact form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      align-items: center;
+      max-width: 400px;
+      margin: auto;
+    }
+    .contact input, .contact textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ddd;
+    }
+    .contact button {
+      background-color: #007bff;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+    }
+    body{
+        background-color: skyblue;
+    }
+    /* Service section */
+ .services {
+      padding: 50px 0;
+      font-size: 10px;
+    }
+    .services-container {
+      display: flex;
+      gap: -10px;
+      flex-wrap: wrap;
+      justify-content: center;
+      font-size: 10px;
+    }
+    .service {
+      background-color: #f9f9f9;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+      width: 250px;
+    }
+    .service i, .social-icons i {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+    #username{
+    color: blue;
+    border-radius: 100px;   
+    font-size: 20px;
+    border-color: blue;
+    }
+    #email{
+        color: red;
+        border-radius: 100px;   
+        font-size: 20px;
+        border-color: red;
+    }
+    #password{
+        border-radius: 100px;   
+        color: green;
+        font-size: 20px;
+        border-color: green;
+    }
+    #confirm_password{
+        border-radius: 100px;   
+        color: purple;
+        font-size: 18px;
+        border-color: blue;
+    }
